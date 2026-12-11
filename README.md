@@ -2,7 +2,7 @@
 
 Code and data for
 
-> C. Won, *Annealed bonds double the cost of free vortices in the triangular Ising antiferromagnet* (in preparation).
+> J. Choi, S. Yoo, C. Kim, H. Y. Kwon, and C. Won, *Annealed bonds double the cost of free vortices in the triangular Ising antiferromagnet* (in preparation).
 
 ## The model
 
